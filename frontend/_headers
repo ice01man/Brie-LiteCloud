@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# El service worker y la configuración nunca se guardan en caché,
+# así una versión nueva llega enseguida a los celulares.
+/sw.js
+  Cache-Control: no-cache
+/js/config.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache

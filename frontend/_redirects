@@ -1,0 +1,3 @@
+# Compatibilidad con las direcciones viejas del servidor Express
+/panel    /cocina   301
+/admin    /         302
